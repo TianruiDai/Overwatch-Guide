@@ -31,9 +31,11 @@ test('follow-up for the basis returns the cited timestamp and does not invent a 
   assert.match(result.basis, /02:52/);
   assert.match(result.advice, /依据如下/);
   assert.equal(result.missing.length, 0);
-  const other = advise(points, { hero: '温斯顿', map: '国王大道', situation: '想跳' });
+  const other = advise(points, { hero: '温斯顿', map: '好莱坞', situation: '想跳' });
   assert.equal(other.citations.length, 0);
-  assert.match(other.advice, /国王大道/);
+  assert.match(other.advice, /好莱坞/);
+  const kingsRow = advise(points, { hero: '温斯顿', map: '国王大道', situation: '想跳' });
+  assert.equal(kingsRow.citations[0].timestamp, '18:20');
 });
 
 test('pending verification is labeled and ranked below a current point', () => {

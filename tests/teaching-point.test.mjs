@@ -52,13 +52,23 @@ test('seed file keeps the Winston batches pending review', async () => {
   const ilios = await store.list({ hero: '温斯顿', map: '伊利奥斯' });
   const suravasa = await store.list({ hero: '温斯顿', map: '苏拉瓦萨' });
   const newJunkCity = await store.list({ hero: '温斯顿', map: '新渣客城' });
+  const lesson = await store.list({ hero: '温斯顿' });
+  const shambali = lesson.filter(point => point.map === '香巴里寺院');
+  const esperanza = lesson.filter(point => point.map === '埃斯佩兰萨');
+  const kingsRow = lesson.filter(point => point.map === '国王大道');
+  const gibraltar = lesson.filter(point => point.map === '监测站：直布罗陀');
   assert.equal(runasapi.length, 5);
   assert.equal(ilios.length, 2);
   assert.equal(suravasa.length, 5);
   assert.equal(newJunkCity.length, 4);
+  assert.equal(shambali.length, 1);
+  assert.equal(esperanza.length, 1);
+  assert.equal(kingsRow.length, 1);
+  assert.equal(gibraltar.length, 1);
   assert.deepEqual(ilios.map(point => point.timestamp), ['09:13', '10:40']);
   assert.deepEqual(suravasa.map(point => point.timestamp), ['00:19', '01:17', '05:10', '11:37', '12:48']);
   assert.deepEqual(newJunkCity.map(point => point.timestamp), ['04:46', '07:10', '09:38', '10:07']);
+  assert.deepEqual([...shambali, ...esperanza, ...kingsRow, ...gibraltar].map(point => point.timestamp), ['00:28', '10:03', '18:20', '28:13']);
   assert.deepEqual(newJunkCity.map(point => point.id), [
     'BV1vq4p68E9L-winston-001',
     'BV1vq4p68E9L-winston-003',
@@ -67,6 +77,7 @@ test('seed file keeps the Winston batches pending review', async () => {
   ]);
   assert.ok(suravasa.every(point => point.source_creator.includes('Junbin') && !point.source_video.includes('vd_source')));
   assert.ok(newJunkCity.every(point => point.source_creator.includes('Donghak') && !point.source_video.includes('?')));
-  assert.ok([...runasapi, ...ilios, ...suravasa, ...newJunkCity].every(point => point.status === 'pending_review' && point.source_video.startsWith('https://')));
-  assert.equal((await store.list()).length, 16);
+  assert.ok([...shambali, ...esperanza, ...kingsRow, ...gibraltar].every(point => point.source_creator.includes('호랑나비_') && point.source_video === 'https://www.bilibili.com/video/BV13txS6tEjV'));
+  assert.ok([...runasapi, ...ilios, ...suravasa, ...newJunkCity, ...shambali, ...esperanza, ...kingsRow, ...gibraltar].every(point => point.status === 'pending_review' && point.source_video.startsWith('https://')));
+  assert.equal(lesson.length, 20);
 });

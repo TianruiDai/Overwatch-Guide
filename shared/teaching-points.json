@@ -353,5 +353,95 @@
     "version_tag": "标准5v5机制复核｜官方补丁基线2026-12-03｜审核2026-12-06",
     "weight": 0.9,
     "status": "pending_review"
+  },
+  {
+    "id": "BV13txS6tEjV-winston-001",
+    "hero": "温斯顿",
+    "map": "香巴里寺院",
+    "position": {
+      "role_area_tags": [
+        "self: 首段车道旁，红砖楼二楼外侧的白石矮墙下",
+        "teammate_role_unknown: 自己右上方的平台边缘，职责信息不足"
+      ],
+      "natural_language": "自己落在红砖楼二楼外侧的白石矮墙下，右上方平台边缘有一名队友，队友职责信息不足。"
+    },
+    "situation": "防守首段运载目标，红砖楼二楼侧平台有敌人；自己刚跃起进行短时施压，并已回到低位掩体。",
+    "own_skill_state": "录像HUD：生命625/625；喷射背包约2秒后可用，屏障发射器约8秒后可用；原始暴怒充能约23%。",
+    "decision_analysis": "贴白石墙减少同时承受的火力，用掩体过渡跳跃与屏障的冷却；需要露头消耗时，应能及时缩回墙后，再根据资源恢复情况决定是否重新抢高位。二楼短时施压用于减轻队友的正面压力，后续动作要保证还能进行下一轮进退。",
+    "timestamp": "00:28",
+    "core_idea": "高处施压后及时回到掩体，等资源恢复再发起下一轮压力。",
+    "source_video": "https://www.bilibili.com/video/BV13txS6tEjV",
+    "source_creator": "Junbin（标题所署第一视角）｜B站上传：호랑나비_",
+    "version_tag": "标准5v5机制复核｜官方补丁基线2026-12-03｜审核2026-12-06",
+    "weight": 0.9,
+    "status": "pending_review"
+  },
+  {
+    "id": "BV13txS6tEjV-winston-002",
+    "hero": "温斯顿",
+    "map": "埃斯佩兰萨",
+    "position": {
+      "role_area_tags": [
+        "self: 黄色电车附近的街道入口，转动视角观察街口",
+        "teammate_role_unknown: 前方街口与右侧街道可见友军，职责信息不足",
+        "support: 安娜具体站位信息不足，仅确认队伍消息中的资源报告"
+      ],
+      "natural_language": "自己在黄色电车附近的街道入口观察，前方街口和右侧可见友军，安娜的具体站位信息不足。"
+    },
+    "situation": "机动推进中，己方推进距离约113.10米，对方约12.54米，机器人附近正在交战；此前一名己方辅助阵亡，HUD为4对4，自己准备入场。",
+    "own_skill_state": "录像HUD：生命625/625；喷射背包与屏障发射器均可用；原始暴怒充能约79%，弹药102/120。",
+    "decision_analysis": "准备跳入时先观察前方和侧面的剩余队友，确认自身喷射背包与屏障可以衔接，再用倒计时传达入场时机，减少自己先到而队友来不及参与的脱节。若计划让安娜跟纳米激素，还需确认其已经就绪；此前91%的资源报告不能直接作为跟大承诺。",
+    "timestamp": "10:03",
+    "core_idea": "先确认队友位置和可用资源，再用倒计时协调温斯顿的入场。",
+    "source_video": "https://www.bilibili.com/video/BV13txS6tEjV",
+    "source_creator": "Junbin（标题所署第一视角）｜B站上传：호랑나비_",
+    "version_tag": "标准5v5机制复核｜官方补丁基线2026-12-03｜审核2026-12-06",
+    "weight": 0.9,
+    "status": "pending_review"
+  },
+  {
+    "id": "BV13txS6tEjV-winston-003",
+    "hero": "温斯顿",
+    "map": "国王大道",
+    "position": {
+      "role_area_tags": [
+        "self: 红巴士旁白色建筑的二楼外沿",
+        "support: 天使在自己左侧空中",
+        "teammate_role_unknown: 其他可见队友位于左下方街道或墙后，职责信息不足"
+      ],
+      "natural_language": "自己在红巴士旁白色建筑的二楼外沿，天使位于左侧空中，其余可见队友在左下方街道或墙后。"
+    },
+    "situation": "A点防守，敌方莱因哈特此前在街道正面施压；自己从低地交战转到二楼侧角，敌方雾子出现在前方。",
+    "own_skill_state": "录像HUD：生命490/625；喷射背包约2秒后可用，屏障发射器约4秒后可用；原始暴怒充能约35%，弹药42/120。",
+    "decision_analysis": "利用侧面高位形成新的施压角度，让敌方分配注意力，给正面队友争取行动窗口。血量和弹药下降时沿白墙收回，再回到雕像附近、队友所在一侧的掩体；转移路线应同时满足能施压和能撤回，而不以追到某个敌人为唯一目标。",
+    "timestamp": "18:20",
+    "core_idea": "改变施压角度牵引注意力，并为自己保留回到队友一侧的路线。",
+    "source_video": "https://www.bilibili.com/video/BV13txS6tEjV",
+    "source_creator": "Junbin（标题所署第一视角）｜B站上传：호랑나비_",
+    "version_tag": "标准5v5机制复核｜官方补丁基线2026-12-03｜审核2026-12-06",
+    "weight": 0.9,
+    "status": "pending_review"
+  },
+  {
+    "id": "BV13txS6tEjV-winston-004",
+    "hero": "温斯顿",
+    "map": "监测站：直布罗陀",
+    "position": {
+      "role_area_tags": [
+        "self: 机库上层门侧，与追来的D.Va近距离接触",
+        "teammate_role_unknown: 自己左下方机库区域可见蓝方轮廓，职责信息不足"
+      ],
+      "natural_language": "自己在机库上层门侧与D.Va接触，左下方机库区域可见一名队友轮廓，队友职责信息不足。"
+    },
+    "situation": "运载目标进攻机库段，D.Va正在高处处理自己；同一窗口的教学字幕指出死神仍在下方，己方需要通过机库入口跟进。",
+    "own_skill_state": "录像HUD：生命549/625；喷射背包可用，屏障发射器约1秒后可用；原始暴怒充能约84%，弹药97/120。",
+    "decision_analysis": "利用上下层的分隔维持高位压力，优先保存生命与再次转移所需的技能，在D.Va来处理自己时为队友争取进入机库的机会。若低地敌人跟上或自己难以继续存活，应换掩体或转移，并重新评估队友能否实际利用入口；不能把死神暂在低地理解为他无法追上。",
+    "timestamp": "28:13",
+    "core_idea": "当D.Va追到高处、死神还在低地时，以存活和持续施压争取队友的进场时间。",
+    "source_video": "https://www.bilibili.com/video/BV13txS6tEjV",
+    "source_creator": "Junbin（标题所署第一视角）｜B站上传：호랑나비_",
+    "version_tag": "标准5v5机制复核｜官方补丁基线2026-12-03｜审核2026-12-06",
+    "weight": 0.9,
+    "status": "pending_review"
   }
 ]
