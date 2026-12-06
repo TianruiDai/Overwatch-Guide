@@ -6,7 +6,7 @@
 
 ## 数据
 
-唯一数据文件是 [shared/teaching-points.json](shared/teaching-points.json)。现在是温斯顿的 12 条种子：鲁纳塞彼 5 条、伊利奥斯 2 条（Guxue），苏拉瓦萨 5 条（Junbin 第一视角，上传者红心芭乐爽脆甜）。状态都是 `pending_review`，不是已验收结论。苏拉瓦萨这批没有教学字幕，决策分析是画面复盘建议，不是选手原话。
+唯一数据文件是 [shared/teaching-points.json](shared/teaching-points.json)。现在是温斯顿的 16 条种子：鲁纳塞彼 5 条、伊利奥斯 2 条（Guxue），苏拉瓦萨 5 条（Junbin 第一视角），新渣客城 4 条（Donghak 第一视角）。后两批上传者都是红心芭乐爽脆甜。状态都是 `pending_review`，不是已验收结论。苏拉瓦萨和新渣客城没有教学字幕，决策分析是画面复盘建议，不是选手原话。新渣客城初稿里的 06:33 片段已暂缓，没有入库。
 
 ## 接口
 

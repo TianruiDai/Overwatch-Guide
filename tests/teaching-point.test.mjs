@@ -51,12 +51,22 @@ test('seed file keeps the Winston batches pending review', async () => {
   const runasapi = await store.list({ hero: '温斯顿', map: '鲁纳塞彼' });
   const ilios = await store.list({ hero: '温斯顿', map: '伊利奥斯' });
   const suravasa = await store.list({ hero: '温斯顿', map: '苏拉瓦萨' });
+  const newJunkCity = await store.list({ hero: '温斯顿', map: '新渣客城' });
   assert.equal(runasapi.length, 5);
   assert.equal(ilios.length, 2);
   assert.equal(suravasa.length, 5);
+  assert.equal(newJunkCity.length, 4);
   assert.deepEqual(ilios.map(point => point.timestamp), ['09:13', '10:40']);
   assert.deepEqual(suravasa.map(point => point.timestamp), ['00:19', '01:17', '05:10', '11:37', '12:48']);
+  assert.deepEqual(newJunkCity.map(point => point.timestamp), ['04:46', '07:10', '09:38', '10:07']);
+  assert.deepEqual(newJunkCity.map(point => point.id), [
+    'BV1vq4p68E9L-winston-001',
+    'BV1vq4p68E9L-winston-003',
+    'BV1vq4p68E9L-winston-004',
+    'BV1vq4p68E9L-winston-005'
+  ]);
   assert.ok(suravasa.every(point => point.source_creator.includes('Junbin') && !point.source_video.includes('vd_source')));
-  assert.ok([...runasapi, ...ilios, ...suravasa].every(point => point.status === 'pending_review' && point.source_video.startsWith('https://')));
-  assert.equal((await store.list()).length, 12);
+  assert.ok(newJunkCity.every(point => point.source_creator.includes('Donghak') && !point.source_video.includes('?')));
+  assert.ok([...runasapi, ...ilios, ...suravasa, ...newJunkCity].every(point => point.status === 'pending_review' && point.source_video.startsWith('https://')));
+  assert.equal((await store.list()).length, 16);
 });
