@@ -1,5 +1,5 @@
 import { store } from './store.mjs';
-import { advise } from './advice.mjs';
+import { adviseWithModel } from './advice.mjs';
 
 export class ApiError extends Error {
   constructor(status, message, errors) {
@@ -59,7 +59,7 @@ export async function handleApi(request) {
     }
     if (url.pathname === '/api/advice') {
       const points = await store.list();
-      return json(advise(points, body));
+      return json(await adviseWithModel(points, body));
     }
     return json({ error: '接口不存在。' }, 404);
   } catch (error) {

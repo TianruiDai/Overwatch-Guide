@@ -2,6 +2,7 @@ import {
   isVersionPending,
   sameName
 } from '../shared/teaching-point.mjs';
+import { completeAdvice, modelConfig, parseModelContent } from './deepseek.mjs';
 
 const STATUS_RANK = {
   active: 3,
@@ -46,7 +47,7 @@ export function retrieveTeachingPoints(points, query, limit = 3) {
     .map(point => ({ point, score: scorePoint(point, query) }))
     .filter(item => item.score >= 0)
     .sort((a, b) => b.score - a.score || b.point.weight - a.point.weight || a.point.id.localeCompare(b.point.id))
-    .slice(0, limit)
+    .slice(0, limit == null ? undefined : limit)
     .map(item => item.point);
 }
 
@@ -135,4 +136,108 @@ export function advise(points, query = {}) {
     missing,
     basis: wantsBasis(query) ? basis : ''
   };
+}
+
+const FALLBACK_ADVICE = '本次模型不可用，以下只是教学点摘录。';
+
+function promptFor(query, context) {
+  const library = context.map(point => ({
+    id: point.id,
+    timestamp: point.timestamp,
+    status: point.status,
+    version_tag: point.version_tag,
+    position: point.position?.natural_language,
+    situation: point.situation,
+    own_skill_state: point.own_skill_state,
+    decision_analysis: point.decision_analysis,
+    core_idea: point.core_idea
+  }));
+  return [
+    {
+      role: 'system',
+      content: [
+        '你是守望先锋局势建议助手。教学点的优先级高于你自己的守望知识，冲突时以教学点为准。',
+        '不要搜索网页或视频，不要编造教学点 id、时间戳或视频链接。',
+        '只输出一个 JSON 对象，不要 Markdown。',
+        '格式：{"evidence_ids":["id"],"advice":[{"text":"一句建议","evidence_id":"id或空字符串"}]}。',
+        'evidence_id 只能是本次给出的 id，或空字符串。空字符串表示这句不是教学点原文支持的判断。',
+        '思考过程不要写进 JSON。'
+      ].join('')
+    },
+    {
+      role: 'user',
+      content: JSON.stringify({
+        hero: text(query.hero),
+        map: text(query.map),
+        situation: text(query.situation),
+        teammate_positions: text(query.teammate_positions),
+        threats: text(query.threats),
+        own_skill_state: text(query.own_skill_state),
+        library_hit: library.length > 0,
+        teaching_points: library
+      })
+    }
+  ];
+}
+
+function rewriteModel(parsed, context, missing, reasoning) {
+  const allowed = new Map(context.map(point => [point.id, point]));
+  const ids = [];
+  const remember = id => {
+    if (allowed.has(id) && !ids.includes(id)) ids.push(id);
+  };
+  for (const id of Array.isArray(parsed.evidence_ids) ? parsed.evidence_ids : []) remember(text(id));
+  const suggestions = [];
+  for (const item of parsed.advice) {
+    if (!item || typeof item !== 'object') continue;
+    const sentence = text(item.text);
+    if (!sentence) continue;
+    const id = text(item.evidence_id);
+    const known = allowed.has(id);
+    if (known) remember(id);
+    suggestions.push({ text: sentence, evidence_id: known ? id : '', supplement: !known });
+  }
+  const citations = ids.map(id => citePoint(allowed.get(id)));
+  return {
+    advice: suggestions.map(item => item.supplement ? `模型补充：${item.text}` : item.text).join('\n'),
+    citations,
+    missing,
+    basis: '',
+    suggestions,
+    thinking: text(reasoning),
+    model_used: true,
+    library_empty: context.length === 0
+  };
+}
+
+function withoutModel(excerpt, unavailable) {
+  return {
+    ...excerpt,
+    advice: unavailable && excerpt.citations.length ? FALLBACK_ADVICE : excerpt.advice,
+    suggestions: [],
+    thinking: '',
+    model_used: false
+  };
+}
+
+export async function adviseWithModel(points, query = {}, options = {}) {
+  const excerpt = advise(points, query);
+  const hero = text(query.hero);
+  const map = text(query.map);
+  if (!hero || !map || wantsBasis(query)) return withoutModel(excerpt, false);
+  const config = options.config || modelConfig(options.env);
+  if (!config.enabled) return withoutModel(excerpt, true);
+  const context = retrieveTeachingPoints(points, query, null);
+  try {
+    const completion = await completeAdvice({
+      key: config.key,
+      model: config.model,
+      messages: promptFor(query, context),
+      fetchImpl: options.fetchImpl,
+      timeoutMs: options.timeoutMs
+    });
+    return rewriteModel(parseModelContent(completion.content), context, excerpt.missing, completion.reasoning);
+  } catch {
+    return withoutModel(excerpt, true);
+  }
 }

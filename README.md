@@ -2,7 +2,7 @@
 
 守望先锋教学点知识库。当前只做三件事：教学点结构与存储、种子库、按局面检索并给出带来源的建议。
 
-建议文字直接摘自命中的教学点，不调用外部模型。`npm start` 后打开根路径就是三栏知识库；模型接口还没做。
+`/api/advice` 会读取进程环境变量 `DEEPSEEK_API_KEY` 和 `DEEPSEEK_MODEL`（缺省 `deepseek-flash`），向 `https://api.deepseek.com/chat/completions` 发一次请求。没有密钥、超时或返回无法解析时，建议改成「本次模型不可用，以下只是教学点摘录。」密钥不要写进仓库。细节见 [docs/external-model-advice.md](docs/external-model-advice.md)。
 
 ## 数据
 

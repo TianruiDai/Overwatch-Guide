@@ -181,7 +181,10 @@ function draw() {
         turns.append(article);
       } else {
         const article = el("article", "answer");
-        article.append(el("p", "kicker", "建议"), el("p", "body", turn.result.advice));
+        article.append(el("p", "kicker", "依据"));
+        if (!turn.result.citations.length) {
+          article.append(el("p", "body", turn.result.library_empty ? "库内没有命中。" : "这次没有引用教学点。"));
+        }
         for (const cite of turn.result.citations) {
           const button = el("button", "cite");
           button.type = "button";
@@ -194,6 +197,23 @@ function draw() {
           });
           article.append(button);
         }
+        if (!turn.result.basis_only) {
+          article.append(el("p", "kicker", "建议"));
+          const suggestions = turn.result.suggestions || [];
+          if (suggestions.length) {
+            for (const item of suggestions) {
+              const line = el("p", "body");
+              if (item.supplement) line.append(el("span", "mark", "模型补充"));
+              line.append(document.createTextNode(item.text));
+              article.append(line);
+            }
+          } else {
+            article.append(el("p", "body", turn.result.advice));
+          }
+          if (turn.result.thinking) {
+            article.append(el("p", "kicker", "思考"), el("p", "thinking", turn.result.thinking));
+          }
+        }
         if (turn.result.missing.length) {
           const list = el("ul", "missing");
           for (const item of turn.result.missing) list.append(el("li", null, item.question));
@@ -203,13 +223,33 @@ function draw() {
           const basis = el("button", "text-btn", "依据是什么");
           basis.type = "button";
           basis.disabled = state.busy;
-          basis.addEventListener("click", () => ask("依据是什么", "依据是什么"));
+          basis.addEventListener("click", () => {
+            const cited = turn.result.citations[0];
+            state.turns.push(
+              { role: "user", text: "依据是什么", prompt: "依据是什么" },
+              {
+                role: "assistant",
+                result: {
+                  advice: "",
+                  citations: turn.result.citations,
+                  missing: [],
+                  suggestions: [],
+                  thinking: "",
+                  model_used: false,
+                  basis_only: true,
+                  library_empty: false
+                }
+              }
+            );
+            if (cited) state.selectedId = cited.id;
+            draw();
+          });
           article.append(basis);
         }
         turns.append(article);
       }
     }
-    if (state.busy) turns.append(el("p", "quiet", "检索教学点"));
+    if (state.busy) turns.append(el("p", "quiet", "对照教学点"));
     transcript.append(turns);
   }
 
@@ -231,7 +271,7 @@ function draw() {
   send.type = "submit";
   send.disabled = state.busy || !state.draft.trim() || !state.map;
   entry.append(field, send);
-  form.append(entry, el("p", "hint", "建议摘自教学点，未调用模型"));
+  form.append(entry, el("p", "hint", "有密钥时调用 DeepSeek，否则只摘录教学点"));
   form.addEventListener("submit", event => {
     event.preventDefault();
     const text = state.draft.trim();
