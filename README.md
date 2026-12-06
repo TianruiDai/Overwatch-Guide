@@ -6,7 +6,7 @@
 
 ## 数据
 
-唯一数据文件是 [shared/teaching-points.json](shared/teaching-points.json)。现在是 Guxue 温斯顿在鲁纳塞彼的 5 条种子，状态都是 `pending_review`。
+唯一数据文件是 [shared/teaching-points.json](shared/teaching-points.json)。现在是 Guxue 温斯顿的 7 条种子：鲁纳塞彼 5 条、伊利奥斯 2 条。状态都是 `pending_review`，不是已验收结论。
 
 ## 接口
 

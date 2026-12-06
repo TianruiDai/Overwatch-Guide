@@ -108,5 +108,50 @@
     "version_tag": "正式服5v5｜核验至2026-12-03官方补丁｜审核2026-12-06",
     "weight": 0.9,
     "status": "pending_review"
+  },
+  {
+    "id": "guxue_BV1xapm6KEez_winston_001",
+    "hero": "温斯顿",
+    "map": "伊利奥斯",
+    "position": {
+      "role_area_tags": [
+        "self: 遗迹区域C点旁建筑门洞内",
+        "teammate_role_unknown: 门洞外、自己正前方",
+        "teammate_role_unknown: 自己右侧墙后（轮廓可见）"
+      ],
+      "natural_language": "自己位于伊利奥斯遗迹区域C点旁的建筑门洞内，一名队友在门外正前方，另一名队友在自己右侧墙后；两名队友的职业信息不足。"
+    },
+    "situation": "控制地图第二回合，己方已取得击杀，但C点仍由敌方控制；己方进度47%，敌方约78%，点内和周边仍可能有敌人，不能按已经清场处理。",
+    "own_skill_state": "生命值充足，喷射背包与屏障发射器可用，原始暴怒未就绪；已选择的威能信息不足。",
+    "decision_analysis": "获得击杀后，把下一步行动落实到控制点：结合现场仍存的威胁，与附近队友进入有效区域推进占领，并关注控制权是否正在转移。击杀提供了争点机会，后续仍要应对留守或返场敌人，才能把战斗收益转化为目标收益。",
+    "timestamp": "09:13",
+    "core_idea": "击杀产生机会后，要确认剩余威胁并落实踩点，才能把战斗收益转化为目标进度。",
+    "source_video": "https://www.bilibili.com/video/BV1xapm6KEez",
+    "source_creator": "guxue（OA-Guxue8）",
+    "version_tag": "正式服5v5｜已核验至2026-12-03官方补丁｜审核2026-12-06",
+    "weight": 0.9,
+    "status": "pending_review"
+  },
+  {
+    "id": "guxue_BV1xapm6KEez_winston_002",
+    "hero": "温斯顿",
+    "map": "伊利奥斯",
+    "position": {
+      "role_area_tags": [
+        "self: 遗迹区域C点下沉占领区地面",
+        "teammate_role_unknown: 自己右前方的点边上层平台（是否计入有效触点信息不足）"
+      ],
+      "natural_language": "自己位于伊利奥斯遗迹区域C点的下沉占领区地面，一名队友在自己右前方的点边上层平台；该队友的职业及其位置是否计入有效触点，均信息不足。"
+    },
+    "situation": "第二回合加时，己方进度89%，敌方99%且仍持有C点，画面显示正在争夺；点内已有己方成员，点边仍有敌人施压，需要避免后续出现触点中断。",
+    "own_skill_state": "生命值已损失约一半，正在受到侵入影响，喷射背包、屏障发射器与终极技能图标显示暂不可用；此刻终极技能的充能情况信息不足。",
+    "decision_analysis": "自己先在点内维持争夺，并提醒队友及时补充触点。需要离点施压时，应先确认己方仍有人能够延续争夺；受侵入期间，按当前可执行的行动安排续点，不把暂时禁用的技能当成可立即使用的资源。这样可降低因同时离点或错误估计自身续点能力而失去加时机会的风险。",
+    "timestamp": "10:40",
+    "core_idea": "加时安排进退时，先保证己方对有效占领区域的争夺持续，再安排离点施压。",
+    "source_video": "https://www.bilibili.com/video/BV1xapm6KEez",
+    "source_creator": "guxue（OA-Guxue8）",
+    "version_tag": "正式服5v5｜已核验至2026-12-03官方补丁｜审核2026-12-06",
+    "weight": 0.9,
+    "status": "pending_review"
   }
 ]

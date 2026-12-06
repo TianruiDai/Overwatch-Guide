@@ -46,9 +46,13 @@ test('store writes a point and reads it back by hero and map', async () => {
   assert.equal(queryTeachingPoints(raw, { status: 'pending_review' }).length, 1);
 });
 
-test('seed file is a valid teaching-point array for Winston on Runasapi', async () => {
+test('seed file keeps both Winston batches pending review', async () => {
   const store = createStore(new URL('../shared/teaching-points.json', import.meta.url));
-  const points = await store.list({ hero: '温斯顿', map: '鲁纳塞彼' });
-  assert.ok(points.length >= 5);
-  assert.ok(points.every(point => point.status === 'pending_review' && point.timestamp && point.source_video));
+  const runasapi = await store.list({ hero: '温斯顿', map: '鲁纳塞彼' });
+  const ilios = await store.list({ hero: '温斯顿', map: '伊利奥斯' });
+  assert.equal(runasapi.length, 5);
+  assert.equal(ilios.length, 2);
+  assert.deepEqual(ilios.map(point => point.timestamp), ['09:13', '10:40']);
+  assert.ok([...runasapi, ...ilios].every(point => point.status === 'pending_review' && point.source_video.startsWith('https://')));
+  assert.equal((await store.list()).length, 7);
 });
