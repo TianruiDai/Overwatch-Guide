@@ -46,13 +46,17 @@ test('store writes a point and reads it back by hero and map', async () => {
   assert.equal(queryTeachingPoints(raw, { status: 'pending_review' }).length, 1);
 });
 
-test('seed file keeps both Winston batches pending review', async () => {
+test('seed file keeps the Winston batches pending review', async () => {
   const store = createStore(new URL('../shared/teaching-points.json', import.meta.url));
   const runasapi = await store.list({ hero: '温斯顿', map: '鲁纳塞彼' });
   const ilios = await store.list({ hero: '温斯顿', map: '伊利奥斯' });
+  const suravasa = await store.list({ hero: '温斯顿', map: '苏拉瓦萨' });
   assert.equal(runasapi.length, 5);
   assert.equal(ilios.length, 2);
+  assert.equal(suravasa.length, 5);
   assert.deepEqual(ilios.map(point => point.timestamp), ['09:13', '10:40']);
-  assert.ok([...runasapi, ...ilios].every(point => point.status === 'pending_review' && point.source_video.startsWith('https://')));
-  assert.equal((await store.list()).length, 7);
+  assert.deepEqual(suravasa.map(point => point.timestamp), ['00:19', '01:17', '05:10', '11:37', '12:48']);
+  assert.ok(suravasa.every(point => point.source_creator.includes('Junbin') && !point.source_video.includes('vd_source')));
+  assert.ok([...runasapi, ...ilios, ...suravasa].every(point => point.status === 'pending_review' && point.source_video.startsWith('https://')));
+  assert.equal((await store.list()).length, 12);
 });

@@ -153,5 +153,115 @@
     "version_tag": "正式服5v5｜已核验至2026-12-03官方补丁｜审核2026-12-06",
     "weight": 0.9,
     "status": "pending_review"
+  },
+  {
+    "id": "junbin_BV1qYnS6xEXg_winston_001",
+    "hero": "温斯顿",
+    "map": "苏拉瓦萨",
+    "position": {
+      "role_area_tags": [
+        "self: A点外街道的紫色门框内侧",
+        "teammate_role_unknown: 右前方木格栅墙后，职责信息不足"
+      ],
+      "natural_language": "自己在A点外街道的紫色门框内侧探视前方交火路线，右前方木格栅墙后有一名友方轮廓，其职责信息不足。"
+    },
+    "situation": "首个闪点尚未解锁，倒计时约14秒；双方已经在点外交火，前方街道有敌方火力。",
+    "own_skill_state": "生命约555/625；喷射背包和屏障投射器均可用；弹药约73；原始暴怒约4%。这些数值仅描述该录像时刻。",
+    "decision_analysis": "借门框短暂探头消耗，受到火力后回到门框内侧，维持喷射背包和屏障投射器可用；再根据闪点开放和队友接战位置决定进场。地形可以承担消耗阶段的遮挡，使关键技能留给需要跨越暴露区或近距离交战的时刻。",
+    "timestamp": "00:19",
+    "core_idea": "目标开放前，用掩体完成试探与消耗，把位移和屏障留给真正需要进场的窗口。",
+    "source_video": "https://www.bilibili.com/video/BV1qYnS6xEXg",
+    "source_creator": "红心芭乐爽脆甜（上传者）；Junbin（第一视角选手）",
+    "version_tag": "标准5v5机制复核｜官方补丁基线2026-12-03｜审核2026-12-06",
+    "weight": 0.9,
+    "status": "pending_review"
+  },
+  {
+    "id": "junbin_BV1qYnS6xEXg_winston_002",
+    "hero": "温斯顿",
+    "map": "苏拉瓦萨",
+    "position": {
+      "role_area_tags": [
+        "self: A点侧面小房间内，面向通往外街道的拱门",
+        "support: 卢西奥CHORONG位于门外前方街道，约16米"
+      ],
+      "natural_language": "自己位于A点侧面小房间内，门外前方约16米处是卢西奥CHORONG，可朝其附近的街道转角撤回。"
+    },
+    "situation": "A点由敌方控制，己方进度约33%、敌方约16%；己方连续减员，此刻存活计数为己方2人、敌方4人。",
+    "own_skill_state": "生命约286/625；喷射背包可用；屏障投射器冷却约6秒；弹药很低且正在换弹；原始暴怒约61%。",
+    "decision_analysis": "在人数劣势、生命偏低且屏障仍冷却时，优先将可用的喷射背包用于回到卢西奥附近的街角，借墙体避火；屏障恢复后结合墙角争取恢复时间，再决定是否重新接战。这样可以降低继续单独承压的风险，保住下一轮集结所需的坦克。",
+    "timestamp": "01:17",
+    "core_idea": "人数与资源同时落后时，把下一次位移用于回到辅助和掩体附近，为下一轮接战保留自己。",
+    "source_video": "https://www.bilibili.com/video/BV1qYnS6xEXg",
+    "source_creator": "红心芭乐爽脆甜（上传者）；Junbin（第一视角选手）",
+    "version_tag": "标准5v5机制复核｜官方补丁基线2026-12-03｜审核2026-12-06",
+    "weight": 0.9,
+    "status": "pending_review"
+  },
+  {
+    "id": "junbin_BV1qYnS6xEXg_winston_003",
+    "hero": "温斯顿",
+    "map": "苏拉瓦萨",
+    "position": {
+      "role_area_tags": [
+        "self: C点黄色拱门内侧台阶，贴近占领区域",
+        "damage: 秩序之光HEESANG位于前方同一门口"
+      ],
+      "natural_language": "自己在C点黄色拱门内侧台阶，秩序之光HEESANG已在前方门口，双方可以同时攻击堵在入口附近的敌方D.Va。"
+    },
+    "situation": "C点仍由敌方控制，己方进度约65%、敌方约51%；己方已经造成人数优势，此刻存活计数为5对2，点口仍有敌方坦克阻挡。",
+    "own_skill_state": "生命625/625；喷射背包和屏障投射器可用；原始暴怒约54%。",
+    "decision_analysis": "与已经到门口的秩序之光共同处理近处D.Va，把推进落实在点口和占领区；以队友能够同步输出的位置限制追击距离。这样可以把人数优势转成控制权，减少先到场的坦克独自承担近距离交火的时间。",
+    "timestamp": "05:10",
+    "core_idea": "有人数优势时，和近处队友先清掉妨碍占点的威胁，把击杀窗口兑现为目标控制权。",
+    "source_video": "https://www.bilibili.com/video/BV1qYnS6xEXg",
+    "source_creator": "红心芭乐爽脆甜（上传者）；Junbin（第一视角选手）",
+    "version_tag": "标准5v5机制复核｜官方补丁基线2026-12-03｜审核2026-12-06",
+    "weight": 0.9,
+    "status": "pending_review"
+  },
+  {
+    "id": "junbin_BV1qYnS6xEXg_winston_004",
+    "hero": "温斯顿",
+    "map": "苏拉瓦萨",
+    "position": {
+      "role_area_tags": [
+        "self: B点外绿墙建筑的屋檐上方，俯视下方入口",
+        "teammate_role_unknown: B点外附近交火区有友方协同；逐人精确位置与职责信息不足"
+      ],
+      "natural_language": "自己从B点外绿墙建筑的屋檐上方俯视下方入口，附近有随转点到场并参与交火的队友，但该帧各人的精确站位信息不足。"
+    },
+    "situation": "双方闪点比分2比2，下一闪点约9秒后解锁；近点入口已经发生交火，附近存在可接触的敌方目标。",
+    "own_skill_state": "原始暴怒已就绪；喷射背包冷却约5秒、屏障投射器冷却约3秒；弹药约1；生命约705，含额外生命，不能当成常态生命上限。",
+    "decision_analysis": "下一点即将解锁、附近已有队友协同且存在可接触的近点目标时，可以用已就绪的原始暴怒提前施压，争取在解锁前造成减员，为随后占点创造空间。开大时机需要同时匹配队友的跟进能力和目标开放节奏，不能只按倒计时数字决定。",
+    "timestamp": "11:37",
+    "core_idea": "把原始暴怒的进攻窗口与队友协同、闪点开放对齐，争取先造成近点减员，再接占点。",
+    "source_video": "https://www.bilibili.com/video/BV1qYnS6xEXg",
+    "source_creator": "红心芭乐爽脆甜（上传者）；Junbin（第一视角选手）",
+    "version_tag": "标准5v5机制复核｜官方补丁基线2026-12-03｜审核2026-12-06",
+    "weight": 0.9,
+    "status": "pending_review"
+  },
+  {
+    "id": "junbin_BV1qYnS6xEXg_winston_005",
+    "hero": "温斯顿",
+    "map": "苏拉瓦萨",
+    "position": {
+      "role_area_tags": [
+        "self: B点内台阶下、靠近立柱，面向上方入口",
+        "damage: 秩序之光HEESANG位于右前方台阶，对同一机甲交战"
+      ],
+      "natural_language": "自己在B点内台阶下靠近立柱，敌方D.Va位于前方入口附近，秩序之光HEESANG在右前方台阶对同一机甲攻击。"
+    },
+    "situation": "B点由己方控制并发生争夺，己方进度约60%、敌方约20%；近处D.Va正在开启防御矩阵。",
+    "own_skill_state": "生命约623/625；喷射背包可用；屏障投射器冷却约7秒；弹药约59；原始暴怒约70%。",
+    "decision_analysis": "在射程和视线允许时，继续用特斯拉炮主要攻击压近处机甲，并与右前方交战的秩序之光保持同目标配合，无需仅因防御矩阵开启而停火。按官方弹体拦截与攻击类型定义对照，温斯顿的主要电击不受矩阵的弹体拦截限制；继续输出时仍要根据血量、队友跟进和掩体调整位置。",
+    "timestamp": "12:48",
+    "core_idea": "先判断敌方技能拦截哪类攻击；面对防御矩阵，温斯顿可以保持主要电击并配合近处队友施压。",
+    "source_video": "https://www.bilibili.com/video/BV1qYnS6xEXg",
+    "source_creator": "红心芭乐爽脆甜（上传者）；Junbin（第一视角选手）",
+    "version_tag": "标准5v5机制复核｜官方补丁基线2026-12-03｜审核2026-12-06",
+    "weight": 0.9,
+    "status": "pending_review"
   }
 ]
