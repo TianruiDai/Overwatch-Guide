@@ -1,0 +1,112 @@
+[
+  {
+    "id": "guxue_BV1sdx26rEJr_winston_0252",
+    "hero": "温斯顿",
+    "map": "鲁纳塞彼",
+    "position": {
+      "role_area_tags": [
+        "self: 推进机器人左侧的街道墙角掩体",
+        "teammate_role: 信息不足"
+      ],
+      "natural_language": "自己贴在推进路线左侧墙角后，机器人位于右前方；关键队友相对自己的具体位置信息不足。"
+    },
+    "situation": "机器人附近正在争夺，当前切入风险较高；讲解要求等待原始暴怒，并提及队友跟进条件。",
+    "own_skill_state": "原始暴怒尚未充满；喷射背包与屏障发射器可用；生命值未满，正在接受治疗。",
+    "decision_analysis": "先依靠墙角恢复并积累大招，等原始暴怒能支撑这次风险较高的切入，再结合队友能否跟进决定是否跳入。将大招提供的生存保障纳入进场计划。",
+    "timestamp": "02:52",
+    "core_idea": "高风险切入先等关键资源与跟进条件到位，技能能跳不等于时机已到。",
+    "source_video": "https://www.bilibili.com/zh-Hans/video/BV1sdx26rEJr",
+    "source_creator": "Guxue（孤雪）",
+    "version_tag": "正式服5v5｜核验至2026-12-03官方补丁｜审核2026-12-06",
+    "weight": 0.9,
+    "status": "pending_review"
+  },
+  {
+    "id": "guxue_BV1sdx26rEJr_winston_0409",
+    "hero": "温斯顿",
+    "map": "鲁纳塞彼",
+    "position": {
+      "role_area_tags": [
+        "self: 推进路线旁楼体与楼梯一侧的空中",
+        "teammate_role: 正面接战方向，具体掩体位置信息不足"
+      ],
+      "natural_language": "自己位于推进路旁楼体上方，正从侧面回跳队友接战的正面；关键队友的确切站位信息不足。"
+    },
+    "situation": "原始暴怒施压后，讲解连续要求跳回来、帮助队友接战并拉回正面。",
+    "own_skill_state": "原始暴怒即将结束；喷射背包仍有短暂冷却；暴怒期间屏障无法释放。",
+    "decision_analysis": "将下一次跳跃用于回到正面接应队友，再根据技能恢复情况继续施压。把暴怒末段的位移纳入回援安排，让后排施压与正面接战衔接起来。",
+    "timestamp": "04:09",
+    "core_idea": "暴怒施压后安排回到正面的路线，让个人切入服务于队伍的下一轮接战。",
+    "source_video": "https://www.bilibili.com/zh-Hans/video/BV1sdx26rEJr",
+    "source_creator": "Guxue（孤雪）",
+    "version_tag": "正式服5v5｜核验至2026-12-03官方补丁｜审核2026-12-06",
+    "weight": 0.9,
+    "status": "pending_review"
+  },
+  {
+    "id": "guxue_BV1sdx26rEJr_winston_0555",
+    "hero": "温斯顿",
+    "map": "鲁纳塞彼",
+    "position": {
+      "role_area_tags": [
+        "self: 推进路线右侧坡道，附近有公交车掩体",
+        "teammate_role: 左下方街面，具体英雄信息不足"
+      ],
+      "natural_language": "自己位于推进路线右侧坡道，至少一名队友在左下方街面，公交车位于后续消耗路线旁。"
+    },
+    "situation": "自身刚承受伤害并准备再次切入；讲解指出满血目标不易收掉，需要先压低血量。",
+    "own_skill_state": "生命值偏低且正在接受治疗；原始暴怒、喷射背包与屏障发射器可用；已选择闪电链威能。",
+    "decision_analysis": "先恢复生命值，再利用掩体附近的远程攻击角度消耗目标，压低目标血量后寻找跳入机会。使用闪电链时以完全蓄力的辅助攻击命中为触发前提，降低直接跳入后难以完成击杀的风险。",
+    "timestamp": "05:55",
+    "core_idea": "再次切入前先恢复自身资源并远程压血，提高落地后的收割机会。",
+    "source_video": "https://www.bilibili.com/zh-Hans/video/BV1sdx26rEJr",
+    "source_creator": "Guxue（孤雪）",
+    "version_tag": "正式服5v5｜核验至2026-12-03官方补丁｜审核2026-12-06",
+    "weight": 0.9,
+    "status": "pending_review"
+  },
+  {
+    "id": "guxue_BV1sdx26rEJr_winston_0617",
+    "hero": "温斯顿",
+    "map": "鲁纳塞彼",
+    "position": {
+      "role_area_tags": [
+        "self: 推进路旁黄色广告牌与建筑侧门的拐角",
+        "teammate_role: 左侧墙体后可见友方轮廓，具体英雄及职责信息不足"
+      ],
+      "natural_language": "自己退至推进路旁黄色广告牌与侧门之间的拐角，左侧墙体后可见队友轮廓；正在处理D.Va的队友是否就是该人信息不足。"
+    },
+    "situation": "讲解说明自己牵制了敌方多人，队友正在处理D.Va，并要求自己直接撤走；自身随后位于建筑侧门附近。",
+    "own_skill_state": "原始暴怒已经结束；喷射背包和屏障发射器仍在冷却；生命值未满。",
+    "decision_analysis": "牵制敌方多人后撤到侧门掩体，在跳跃和屏障冷却期间维持生存。结合讲解所述的队友正在处理D.Va，本段可复用的安排是用牵制为队友创造处理另一目标的窗口，并保留自己退出的路线。",
+    "timestamp": "06:17",
+    "core_idea": "牵制敌方多人后及时撤出，让队友利用注意力分散的窗口处理另一目标。",
+    "source_video": "https://www.bilibili.com/zh-Hans/video/BV1sdx26rEJr",
+    "source_creator": "Guxue（孤雪）",
+    "version_tag": "正式服5v5｜核验至2026-12-03官方补丁｜审核2026-12-06",
+    "weight": 0.9,
+    "status": "pending_review"
+  },
+  {
+    "id": "guxue_BV1sdx26rEJr_winston_0655",
+    "hero": "温斯顿",
+    "map": "鲁纳塞彼",
+    "position": {
+      "role_area_tags": [
+        "self: 推进路线旁室内右侧柜台或家具掩体附近，面向出口",
+        "teammate_role: 信息不足"
+      ],
+      "natural_language": "自己位于推进路线旁的室内右侧，借柜台或家具附近的位置面向出口接敌；关键队友相对自己的位置信息不足。"
+    },
+    "situation": "敌方使用D.Va，讲解讨论其队友靠近机甲寻求保护的站位；只有附近存在可连锁目标时，本条建议才适用。",
+    "own_skill_state": "闪电链主要威能已选择；蓄力辅助攻击、喷射背包与屏障发射器可用。",
+    "decision_analysis": "当敌方脆皮靠近D.Va且满足连锁条件时，优先以较容易命中的D.Va机甲作为完全蓄力辅助攻击的首个目标，争取同时消耗附近敌人。不要将这一选择外推为任何阵型都必定连锁，也不要把它理解成左键电击的额外效果。",
+    "timestamp": "06:55",
+    "core_idea": "连锁伤害优先选择容易命中且附近聚有其他敌人的首个目标。",
+    "source_video": "https://www.bilibili.com/zh-Hans/video/BV1sdx26rEJr",
+    "source_creator": "Guxue（孤雪）",
+    "version_tag": "正式服5v5｜核验至2026-12-03官方补丁｜审核2026-12-06",
+    "weight": 0.9,
+    "status": "pending_review"
+  }
+]
